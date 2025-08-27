@@ -1,79 +1,60 @@
-This is a new [**React Native**](https://reactnative.dev) project, bootstrapped using [`@react-native-community/cli`](https://github.com/react-native-community/cli).
+# Party Menu Selection App
+A React Native application for selecting dishes for parties, featuring categorized menus, search functionality, and dish filtering.
 
-# Getting Started
+## Features
+Menu Categories: Four meal types (Starter, Main Course, Dessert, Sides) displayed as selectable tabs
 
->**Note**: Make sure you have completed the [React Native - Environment Setup](https://reactnative.dev/docs/environment-setup) instructions till "Creating a new application" step, before proceeding.
+1. Dish List: Each dish card displays name, description, image, and add/remove functionality
+2. Search Functionality: Filter dishes by name within the selected category
+3. Veg/Non-Veg Filter: Toggle between vegetarian and non-vegetarian dishes
+4. Selection Summary: Shows count of selected dishes per category and total
 
-## Step 1: Start the Metro Server
+Ingredient Detail Screen: Displays detailed ingredient information for each dish
 
-First, you will need to start **Metro**, the JavaScript _bundler_ that ships _with_ React Native.
+## Tech Stack
+React Native CLI (not Expo)
+Functional Components with React Hooks
+React Navigation for screen navigation
+Mock JSON data for dishes and ingredients
 
-To start Metro, run the following command from the _root_ of your React Native project:
+### Installation
+Clone the repository:
+git clone <your-repo-url>
+cd partyMenuApp
+Install dependencies:
+npm install
+For Android:
+cd android && ./gradlew assembleDebug
+### APK Location
+The built APK can be found at:
+android/app/build/outputs/apk/debug/app-debug.apk
 
-```bash
-# using npm
-npm start
+### Project Structure
+text
+src/
+  components/     # Reusable components
+  screens/        # App screens
+  navigation/     # Navigation configuration
+  data/          # Mock data
+  styles/        # Style sheets
 
-# OR using Yarn
-yarn start
-```
+!.Implementation Details
+Uses React Navigation for tab and stack navigation
+Implements custom hooks for state management
+Responsive design for various screen sizes
+Clean UI following the provided design guidelines
 
-## Step 2: Start your Application
+Note
+This app was built without emulator testing due to space constraints, but the APK was successfully compiled and can be installed on Android devices for testing.
 
-Let Metro Bundler run in its _own_ terminal. Open a _new_ terminal from the _root_ of your React Native project. Run the following command to start your _Android_ or _iOS_ app:
-
-### For Android
-
-```bash
-# using npm
-npm run android
-
-# OR using Yarn
-yarn android
-```
-
-### For iOS
-
-```bash
-# using npm
-npm run ios
-
-# OR using Yarn
-yarn ios
-```
-
-If everything is set up _correctly_, you should see your new app running in your _Android Emulator_ or _iOS Simulator_ shortly provided you have set up your emulator/simulator correctly.
-
-This is one way to run your app — you can also run it directly from within Android Studio and Xcode respectively.
-
-## Step 3: Modifying your App
-
-Now that you have successfully run the app, let's modify it.
-
-1. Open `App.tsx` in your text editor of choice and edit some lines.
-2. For **Android**: Press the <kbd>R</kbd> key twice or select **"Reload"** from the **Developer Menu** (<kbd>Ctrl</kbd> + <kbd>M</kbd> (on Window and Linux) or <kbd>Cmd ⌘</kbd> + <kbd>M</kbd> (on macOS)) to see your changes!
-
-   For **iOS**: Hit <kbd>Cmd ⌘</kbd> + <kbd>R</kbd> in your iOS Simulator to reload the app and see your changes!
-
-## Congratulations! :tada:
-
-You've successfully run and modified your React Native App. :partying_face:
-
-### Now what?
-
-- If you want to add this new React Native code to an existing application, check out the [Integration guide](https://reactnative.dev/docs/integration-with-existing-apps).
-- If you're curious to learn more about React Native, check out the [Introduction to React Native](https://reactnative.dev/docs/getting-started).
-
-# Troubleshooting
-
-If you can't get this to work, see the [Troubleshooting](https://reactnative.dev/docs/troubleshooting) page.
-
-# Learn More
-
-To learn more about React Native, take a look at the following resources:
-
-- [React Native Website](https://reactnative.dev) - learn more about React Native.
-- [Getting Started](https://reactnative.dev/docs/environment-setup) - an **overview** of React Native and how setup your environment.
-- [Learn the Basics](https://reactnative.dev/docs/getting-started) - a **guided tour** of the React Native **basics**.
-- [Blog](https://reactnative.dev/blog) - read the latest official React Native **Blog** posts.
-- [`@facebook/react-native`](https://github.com/facebook/react-native) - the Open Source; GitHub **repository** for React Native.
+### Assignment Requirements Met
+✅ React Native CLI (no Expo)
+✅ Functional components with React Hooks
+✅ React Navigation implementation
+✅ All required screens implemented
+✅ Search and filter functionality
+✅ Dish selection and summary
+✅ Ingredient detail screen
+✅ Mock data usage
+✅ GitHub repository with complete code
+✅ APK file for testing
